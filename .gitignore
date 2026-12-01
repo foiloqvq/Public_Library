@@ -1,8 +1,7 @@
 __pycache__/
 *.pyc
 
-# C/C++/C# 构建产物（示例工程与将来的工程都适用）
-**/build/
+# C/C++/C# 鏋勫缓浜х墿锛堢ず渚嬪伐绋嬩笌灏嗘潵鐨勫伐绋嬮兘閫傜敤锛?**/build/
 **/bin/
 **/obj/
 *.obj
@@ -13,3 +12,5 @@ CMakeCache.txt
 CMakeFiles/
 .ninja_deps
 .ninja_log
+.obsidian/
+VR-数学世界/
